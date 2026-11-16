@@ -58,6 +58,16 @@ class ApiState {
         'msg' => '商户不存在或密钥错误'
     ];
 
+    const SIGNATURE_REQUIRED = [
+        'code' => 6010,
+        'msg' => '缺少签名'
+    ];
+
+    const SIGNATURE_INVALID = [
+        'code' => 6011,
+        'msg' => '签名错误'
+    ];
+
     const PRODUCT_NEED_ACK = [
         'code' => 7100,
         'msg' => '产品尚未配置'
