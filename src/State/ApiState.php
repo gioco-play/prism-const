@@ -68,6 +68,11 @@ class ApiState {
         'msg' => '签名错误'
     ];
 
+    const SECRET_KEY_IN_BODY = [
+        'code' => 6012,
+        'msg' => '请勿在请求 body 中传送 secret_key'
+    ];
+
     const PRODUCT_NEED_ACK = [
         'code' => 7100,
         'msg' => '产品尚未配置'
